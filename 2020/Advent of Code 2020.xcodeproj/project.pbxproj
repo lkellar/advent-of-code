@@ -7,6 +7,15 @@
 	objects = {
 
 /* Begin PBXCopyFilesBuildPhase section */
+		A008C4853017F09E0060B1D6 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A02E3A2F3006012200F3F743 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 12;
@@ -73,6 +82,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		A008C4873017F09E0060B1D6 /* Day 8 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Day 8"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A02E3A313006012200F3F743 /* Day 3 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Day 3"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A02E3A413006C01D00F3F743 /* Day 4 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Day 4"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A0803F13300E66770094BC38 /* Day 7 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Day 7"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -83,6 +93,14 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		A008C4923017F0EF0060B1D6 /* Exceptions for "Day 8" folder in "Copy Files" phase from "Day 8" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = A008C4853017F09E0060B1D6 /* CopyFiles */;
+			membershipExceptions = (
+				input.txt,
+				spec.txt,
+			);
+		};
 		A02E3A3C3006014500F3F743 /* Exceptions for "Day 3" folder in "Copy Files" phase from "Day 3" target */ = {
 			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
 			buildPhase = A02E3A2F3006012200F3F743 /* CopyFiles */;
@@ -143,6 +161,14 @@
 /* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A008C4883017F09E0060B1D6 /* Day 8 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A008C4923017F0EF0060B1D6 /* Exceptions for "Day 8" folder in "Copy Files" phase from "Day 8" target */,
+			);
+			path = "Day 8";
+			sourceTree = "<group>";
+		};
 		A02E3A323006012200F3F743 /* Day 3 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -202,6 +228,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A008C4843017F09E0060B1D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A02E3A2E3006012200F3F743 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -264,6 +297,7 @@
 				A0ADE5EC3009306200A2F6E3 /* Day 5 */,
 				A0ADE5FC3009380E00A2F6E3 /* Day 6 */,
 				A0803F14300E66770094BC38 /* Day 7 */,
+				A008C4883017F09E0060B1D6 /* Day 8 */,
 				A0D45D323005F82300FFDBA5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -278,6 +312,7 @@
 				A0ADE5EB3009306200A2F6E3 /* Day 5 */,
 				A0ADE5FB3009380E00A2F6E3 /* Day 6 */,
 				A0803F13300E66770094BC38 /* Day 7 */,
+				A008C4873017F09E0060B1D6 /* Day 8 */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -285,6 +320,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A008C4863017F09E0060B1D6 /* Day 8 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A008C48D3017F09E0060B1D6 /* Build configuration list for PBXNativeTarget "Day 8" */;
+			buildPhases = (
+				A008C4833017F09E0060B1D6 /* Sources */,
+				A008C4843017F09E0060B1D6 /* Frameworks */,
+				A008C4853017F09E0060B1D6 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A008C4883017F09E0060B1D6 /* Day 8 */,
+			);
+			name = "Day 8";
+			packageProductDependencies = (
+			);
+			productName = "Day 8";
+			productReference = A008C4873017F09E0060B1D6 /* Day 8 */;
+			productType = "com.apple.product-type.tool";
+		};
 		A02E3A303006012200F3F743 /* Day 3 */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A02E3A373006012200F3F743 /* Build configuration list for PBXNativeTarget "Day 3" */;
@@ -449,6 +506,9 @@
 				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
+					A008C4863017F09E0060B1D6 = {
+						CreatedOnToolsVersion = 26.6;
+					};
 					A02E3A303006012200F3F743 = {
 						CreatedOnToolsVersion = 26.6;
 					};
@@ -493,11 +553,19 @@
 				A0ADE5EA3009306200A2F6E3 /* Day 5 */,
 				A0ADE5FA3009380E00A2F6E3 /* Day 6 */,
 				A0803F12300E66770094BC38 /* Day 7 */,
+				A008C4863017F09E0060B1D6 /* Day 8 */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A008C4833017F09E0060B1D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A02E3A2D3006012200F3F743 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -550,6 +618,28 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		A008C48B3017F09E0060B1D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A008C48C3017F09E0060B1D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 		A02E3A353006012200F3F743 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -825,6 +915,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A008C48D3017F09E0060B1D6 /* Build configuration list for PBXNativeTarget "Day 8" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A008C48B3017F09E0060B1D6 /* Debug */,
+				A008C48C3017F09E0060B1D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A02E3A373006012200F3F743 /* Build configuration list for PBXNativeTarget "Day 3" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
