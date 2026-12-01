@@ -55,11 +55,11 @@
       <CommandLineArguments>
          <CommandLineArgument
             argument = "input.txt"
-            isEnabled = "NO">
+            isEnabled = "YES">
          </CommandLineArgument>
          <CommandLineArgument
             argument = "spec.txt"
-            isEnabled = "YES">
+            isEnabled = "NO">
          </CommandLineArgument>
          <CommandLineArgument
             argument = "two"

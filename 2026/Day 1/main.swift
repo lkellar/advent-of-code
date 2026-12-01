@@ -17,4 +17,24 @@ catch let error as NSError {
     abort()
 }
 
-let lines = contents.split(whereSeparator: \.isNewline).map { String($0) }
+let lines = contents.split(whereSeparator: \.isNewline).map { Int($0)! }
+
+var commons: [Int: Int] = [:]
+
+for num in lines {
+    if let existing = commons[num] {
+        commons[num] = existing + 1
+    } else {
+        commons[num] = 1
+    }
+}
+
+let sorted = commons.sorted { one, two in
+    return PART_TWO ? one.value < two.value : one.value >= two.value
+}
+
+let total = sorted[0...2].reduce(into: 1) { res, next in
+    res *= next.key
+}
+
+print("Most / Least three common IDs multiplied: \(total)")
