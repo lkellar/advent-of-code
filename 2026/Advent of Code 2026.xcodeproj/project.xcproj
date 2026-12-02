@@ -27,10 +27,26 @@
         },
       ],
     }, {
+      "kind": "folder",
+      "path": "Day 2",
+      "target-membership": [
+        "Day 2",
+      ],
+      "membership-exceptions": [
+        {
+          "build-phase": "Day 2/copy/Copy Files",
+          "inclusions": [
+            "input.txt",
+            "spec.txt",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/Day 1", "id": "A05B77C530BE225A00FDF949", "type": "compiled.mach-o.executable", "index": false },
+        { "path": "<PRODUCTS>/Day 2", "id": "A0FE54C430BFDB9700A7610D", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
@@ -39,6 +55,27 @@
       "name": "Day 1",
       "id": "A05B77C430BE225A00FDF949",
       "product": "Products/Day 1",
+      "product-type": "tool",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Copy Files",
+          "bundle-base-path": "build-products-directory",
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_VERSION": "5.0",
+      },
+    }, {
+      "name": "Day 2",
+      "id": "A0FE54C330BFDB9700A7610D",
+      "product": "Products/Day 2",
       "product-type": "tool",
       "build-phases": [
         "compile-sources",
