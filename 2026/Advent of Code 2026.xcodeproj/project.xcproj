@@ -65,6 +65,21 @@
           ],
         },
       ],
+    }, {
+      "kind": "folder",
+      "path": "Day 4",
+      "target-membership": [
+        "Day 4",
+      ],
+      "membership-exceptions": [
+        {
+          "build-phase": "Day 4/copy/Copy Files",
+          "inclusions": [
+            "input.txt",
+            "spec.txt",
+          ],
+        },
+      ],
     },
     { "kind": "group", "name": "Frameworks" },
     {
@@ -74,6 +89,7 @@
         { "path": "<PRODUCTS>/Day 1", "id": "A05B77C530BE225A00FDF949", "type": "compiled.mach-o.executable", "index": false },
         { "path": "<PRODUCTS>/Day 2", "id": "A0FE54C430BFDB9700A7610D", "type": "compiled.mach-o.executable", "index": false },
         { "path": "<PRODUCTS>/Day 3", "id": "A080111130C12C3D00A0D328", "type": "compiled.mach-o.executable", "index": false },
+        { "path": "<PRODUCTS>/Day 4", "id": "A0F37F8F30C280BC008D4852", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
@@ -139,6 +155,27 @@
           "package": "swift-collections",
           "product-name": "OrderedCollections",
           "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_VERSION": "5.0",
+      },
+    }, {
+      "name": "Day 4",
+      "id": "A0F37F8E30C280BC008D4852",
+      "product": "Products/Day 4",
+      "product-type": "tool",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Copy Files",
+          "bundle-base-path": "build-products-directory",
         },
       ],
       "build-settings": {
