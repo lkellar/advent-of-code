@@ -213,6 +213,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -234,6 +235,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -262,6 +264,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -283,6 +286,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -311,6 +315,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -339,6 +344,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -360,6 +366,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -381,6 +388,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -402,6 +410,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -438,6 +447,7 @@
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
+        "DEAD_CODE_STRIPPING": "YES",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
@@ -477,6 +487,7 @@
     "CLANG_WARN_UNREACHABLE_CODE": "YES",
     "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
     "COPY_PHASE_STRIP": "NO",
+    "DEAD_CODE_STRIPPING": "YES",
     "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
     "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
     "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
@@ -504,10 +515,11 @@
     "MTL_FAST_MATH": "YES",
     "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
     "SDKROOT": "macosx",
+    "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
     "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG $(inherited)",
     "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
     "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
   },
-  "last-upgrade": "27.2",
+  "last-upgrade": "27.3",
   "last-swift-update": "27.3",
 }
