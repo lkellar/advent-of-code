@@ -177,6 +177,21 @@
           ],
         },
       ],
+    }, {
+      "kind": "folder",
+      "path": "Day 11",
+      "target-membership": [
+        "Day 11",
+      ],
+      "membership-exceptions": [
+        {
+          "build-phase": "Day 11/copy/Copy Files",
+          "inclusions": [
+            "input.txt",
+            "spec.txt",
+          ],
+        },
+      ],
     },
     { "kind": "group", "name": "Frameworks" },
     {
@@ -193,6 +208,7 @@
         { "path": "<PRODUCTS>/Day 8", "id": "A0A4B1BA30C8BB5300FCA53E", "type": "compiled.mach-o.executable", "index": false },
         { "path": "<PRODUCTS>/Day 9", "id": "A099351030D2443E00C49C9B", "type": "compiled.mach-o.executable", "index": false },
         { "path": "<PRODUCTS>/Day 10", "id": "A04B858D30DCA65B00793C5E", "type": "compiled.mach-o.executable", "index": false },
+        { "path": "<PRODUCTS>/Day 11", "id": "A04B85A230DE25D500793C5E", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
@@ -448,6 +464,27 @@
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
         "DEAD_CODE_STRIPPING": "YES",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_VERSION": "5.0",
+      },
+    }, {
+      "name": "Day 11",
+      "id": "A04B85A130DE25D500793C5E",
+      "product": "Products/Day 11",
+      "product-type": "tool",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Copy Files",
+          "bundle-base-path": "build-products-directory",
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
